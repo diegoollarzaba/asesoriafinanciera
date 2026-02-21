@@ -25,7 +25,6 @@
   </header>
 
   <main>
-    <!-- Hero -->
     <section class="hero">
       <div class="container hero__grid">
         <div class="hero__content">
@@ -53,14 +52,12 @@
       </div>
     </section>
 
-    <!-- Productos -->
     <section id="productos" class="section">
       <div class="container">
         <h2>Productos</h2>
         <p class="section__lead">Elige el plan que mejor se adapte a tu momento de vida.</p>
 
         <div class="cards">
-          <!-- Vida -->
           <article class="card">
             <div class="card__header">
               <h3>Seguro de vida</h3>
@@ -77,7 +74,6 @@
             </div>
           </article>
 
-          <!-- Gastos médicos mayores -->
           <article class="card">
             <div class="card__header">
               <h3>Gastos médicos mayores</h3>
@@ -94,7 +90,6 @@
             </div>
           </article>
 
-          <!-- Ahorro -->
           <article class="card">
             <div class="card__header">
               <h3>Plan de ahorro</h3>
@@ -114,7 +109,6 @@
       </div>
     </section>
 
-    <!-- Beneficios -->
     <section id="beneficios" class="section section--alt">
       <div class="container">
         <h2>Beneficios</h2>
@@ -143,7 +137,6 @@
       </div>
     </section>
 
-    <!-- Testimonios -->
     <section id="testimonios" class="section">
       <div class="container">
         <h2>Testimonios</h2>
@@ -164,54 +157,65 @@
       </div>
     </section>
 
-    <!-- Contacto -->
-    <section id="contacto" class="section section--focus">
-  <div class="container">
-    <h2>📩 Solicita tu cotización</h2>
-    <form id="quoteForm" class="form" action="https://formspree.io/f/mdakqlva" method="POST">
-      <div class="form__grid">
-        <div class="form__group">
-          <label for="nombre">👤 Nombre</label>
-          <input type="text" id="nombre" name="nombre" required>
-        </div>
-        <div class="form__group">
-          <label for="email">📧 Correo</label>
-          <input type="email" id="email" name="email" required>
-        </div>
-        <div class="form__group">
-          <label for="telefono">📱 Teléfono</label>
-          <input type="tel" id="telefono" name="telefono" required>
-        </div>
-        <div class="form__group">
-          <label for="producto">📦 Producto</label>
-          <select id="producto" name="producto" required>
-            <option value="">Selecciona</option>
-            <option value="Vida">💙 Seguro de vida</option>
-            <option value="GMM">🏥 Gastos médicos mayores</option>
-            <option value="Ahorro">💰 Plan de ahorro</option>
-          </select>
-        </div>
-        <div class="form__group form__group--full">
-          <label for="mensaje">📝 Comentarios</label>
-          <textarea id="mensaje" name="mensaje"></textarea>
-        </div>
+    <section class="section" style="background-color: #f0f7ff; text-align: center; padding: 4rem 1rem;">
+      <div class="container">
+        <h2 style="margin-bottom: 1rem;">🚀 Cotiza en tiempo real</h2>
+        <p style="font-size: 1.1rem; margin-bottom: 2rem; color: #4a5568;">Obtén una propuesta personalizada de seguro de vida de manera inmediata.</p>
+        
+        <a href="https://advisorlinks.olelife.com/landing?agentCode=U2FsdGVkX18ztUJEIlfIMqsDbccxzoXpcyt%2Fj1JguhE%3D" 
+           target="_blank" 
+           class="btn" 
+           style="text-decoration: none; background-color: #2563eb; color: white; padding: 1.2rem 2.5rem; border-radius: 8px; font-weight: 700; display: inline-block; transition: background 0.3s;">
+           Cotiza tu seguro de vida aquí
+        </a>
+        <p style="margin-top: 1rem; font-size: 0.85rem; color: #718096;">*Serás redirigido a nuestro portal de Ole Life</p>
       </div>
-      <div class="form__actions">
-        <button type="submit" class="btn">📩 Enviar solicitud</button>
-      </div>
-    </form>
-    <div class="form__success" hidden>✅ ¡Gracias! Tu solicitud fue recibida. Te contactaremos pronto.</div>
+    </section>
 
-    <!-- Botón WhatsApp -->
-    <a href="https://wa.me/526413261812?text=Hola%20quiero%20cotizar%20un%20seguro" 
-       class="btn btn--whatsapp" target="_blank">
-       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-         <path d="M380.9 97.1C339-2.6 228.3-32.2 137.6 9.7 ..."/>
-       </svg>
-       Escríbeme por WhatsApp
-    </a>
-  </div>
-</section>
+    <section id="contacto" class="section section--focus">
+      <div class="container">
+        <h2>📩 Solicita tu cotización</h2>
+        <form id="quoteForm" class="form" action="https://formspree.io/f/mdakqlva" method="POST">
+          <div class="form__grid">
+            <div class="form__group">
+              <label for="nombre">👤 Nombre</label>
+              <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="form__group">
+              <label for="email">📧 Correo</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form__group">
+              <label for="telefono">📱 Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" required>
+            </div>
+            <div class="form__group">
+              <label for="producto">📦 Producto</label>
+              <select id="producto" name="producto" required>
+                <option value="">Selecciona</option>
+                <option value="Vida">💙 Seguro de vida</option>
+                <option value="GMM">🏥 Gastos médicos mayores</option>
+                <option value="Ahorro">💰 Plan de ahorro</option>
+              </select>
+            </div>
+            <div class="form__group form__group--full">
+              <label for="mensaje">📝 Comentarios</label>
+              <textarea id="mensaje" name="mensaje"></textarea>
+            </div>
+          </div>
+          <div class="form__actions">
+            <button type="submit" class="btn">📩 Enviar solicitud</button>
+          </div>
+        </form>
+        <div class="form__success" hidden>✅ ¡Gracias! Tu solicitud fue recibida. Te contactaremos pronto.</div>
+
+        <a href="https://wa.me/526413261812?text=Hola%20quiero%20cotizar%20un%20seguro" 
+           class="btn btn--whatsapp" target="_blank" style="margin-top: 2rem; display: inline-flex; align-items: center; gap: 10px;">
+           Escríbeme por WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
 
   <footer class="footer">
     <div class="container footer__grid">
@@ -229,20 +233,18 @@
         </ul>
       </div>
       <div>
-<div>
-  <h5>📩 Contacto</h5>
-  <ul class="footer__list">
-    <li>📧 <a href="mailto:diegoollarzaba55@gmail.com">diegoollarzaba55@gmail.com</a></li>
-    <li>
-         WhatsApp: +52 641 326 1812
-      </a>
-    </li>
-    <li>🕘 Horario: L–V 9:00–18:00</li>
-  </ul>
-</div>
-</div>
-<div class="container footer__bottom">
-  <small>© 2026 diegoollarzaba. Todos los derechos reservados.</small>
-  <small><a href="#">📜 Aviso de privacidad</a></small>
-</div>
-</footer>
+        <h5>📩 Contacto</h5>
+        <ul class="footer__list">
+          <li>📧 <a href="mailto:diegoollarzaba55@gmail.com">diegoollarzaba55@gmail.com</a></li>
+          <li>📱 WhatsApp: +52 641 326 1812</li>
+          <li>🕘 Horario: L–V 9:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer__bottom" style="margin-top: 2rem; border-top: 1px solid #444; padding-top: 1rem;">
+      <small>© 2026 diegoollarzaba. Todos los derechos reservados.</small>
+      <small><a href="#">📜 Aviso de privacidad</a></small>
+    </div>
+  </footer>
+</body>
+</html>
